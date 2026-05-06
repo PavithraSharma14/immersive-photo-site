@@ -1,10 +1,9 @@
-# immersive-photo-site
-A clean, minimal HTML &amp; CSS photography website with a picture-background layout and a slide-out side menu.
+# 📸 Immersive Photo Site
 
-**Simple Photography Website**
+An interactive and visually engaging photo gallery designed to provide an immersive browsing experience with smooth UI and responsive layouts.
 
-**Short description**  
-A clean, minimal photography landing site built with plain HTML & CSS. Features an immersive picture-background layout and an elegant slide-out side menu that appears when clicking the menu icon.
+🔗 Live Demo: https://pavithrasharma14.github.io/immersive-photo-site/  
+📂 GitHub: https://github.com/PavithraSharma14/immersive-photo-site
 
 ---
 
@@ -15,8 +14,11 @@ A clean, minimal photography landing site built with plain HTML & CSS. Features 
 
 ---
 
-## Demo Live
-https://pavithrasharma14.github.io/immersive-photo-site/
+## 🧰 Tech Stack
+
+- HTML5  
+- CSS3  
+- JavaScript  
 
 ---
 
@@ -38,5 +40,5 @@ This project is a simple yet elegant starting point for a photography portfolio.
 Feel free to **fork, customize, and showcase** your own stunning photos with it.  
 
 If you like this project, don’t forget to ⭐ the repo — it helps others discover it too!
-   cd immersive-photo-site
+
 
